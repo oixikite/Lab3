@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Web Server Test</title>
+</head>
+<body>
+    <h1>HTTP GET Test: Static Content</h1>
+    <p>This content is served via the simple C server's GET handler.</p>
+
+    <hr>
+    
+    <h2>HTTP POST & CGI Test: Dynamic Content</h2>
+    <form method="POST" action="/cgi-program">
+        Name: <input type="text" name="name"><br>
+        Age: <input type="text" name="age"><br>
+        <input type="submit" value="Submit to CGI">
+    </form>
+</body>
+</html>
